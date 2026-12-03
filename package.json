@@ -1,0 +1,16 @@
+{
+  "name": "ejercicio-torneo-pokemon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Torneo Pokémon asíncrono en TypeScript, sin dependencias en tiempo de ejecución.",
+  "scripts": {
+    "start": "node pokemon-tournament.ts",
+    "demo": "node pokemon-tournament.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3"
+  }
+}
